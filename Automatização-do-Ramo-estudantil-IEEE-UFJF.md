@@ -1,0 +1,2 @@
+Olá tudo bem?
+Este página tem como objetivo auxiliar no desenvolvimento do projeto de automatização da sala do ramo estudantil IEEE UFJF, onde o mesmo foi desenvolvido para anexar o código desenvolvido na IDE.ino descrido no linguagem de programação em C++ e HTML.
