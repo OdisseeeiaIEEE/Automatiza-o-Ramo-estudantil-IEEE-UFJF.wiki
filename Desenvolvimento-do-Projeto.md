@@ -14,4 +14,4 @@ circuito com sensor de refletância.
 * <img src="https://europe1.discourse-cdn.com/arduino/original/4X/c/8/c/c8c014e2995b9214290f7864aa47e887ffa1a827.png" width="300">
 
 
-
+Através do processo vamos desenvolver um uma sala automátizade maneira a controlar todo o circuito do ramo 
